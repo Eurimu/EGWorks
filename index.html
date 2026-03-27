@@ -1,0 +1,482 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset='utf-8'>
+    <meta http-equiv='X-UA-Compatible' content='IE=edge'>
+    <title>EG Works · Diseño & Desarrollo Web</title>
+
+    <!--Favicon-->
+    <link rel="icon" type="image/png" href="images/favicon.webp">
+
+    <meta name='viewport' content='width=device-width, initial-scale=1'>
+    <link rel='stylesheet' type="text/css" media="screen" href='css/styles.css'>
+    <script src='js/main.js' defer></script>
+
+    <meta name="description"
+        content="Diseño y desarrollo web personalizado para negocios que buscan crecer. EG Works crea páginas intuitivas, modernas y adaptadas a tus objetivos.">
+
+    <!-- GOOGLE FONTS (Merriweather) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Merriweather:ital,opsz,wght@0,18..144,300..900;1,18..144,300..900&display=swap"
+        rel="stylesheet">
+
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+
+</head>
+
+<body>
+
+    <!--MENÚ DE NAVEGACIÓN PRINCIPAL DE LA WEB (Navbar)-->
+    <nav class="nav" aria-label="Navegación principal">
+        <div class="container nav__container">
+
+            <!--LOGO (con enlace al inicio)-->
+            <a href="index.html" title="Ir a la página de Inicio">
+                <img class="logo" src="images/logo.png" alt="EG Works" loading="lazy">
+            </a>
+
+            <!-- Menú de enlaces -->
+            <ul class="nav__menu">
+                <li><a href="index.html" title="Inicio" class="active">Inicio</a></li>
+                <li><a href="sobremi.html" title="Sobre mí">Sobre mí</a></li>
+                <li><a href="servicios.html" title="Servicios">Servicios</a></li>
+                <li><a href="contacto.html" title="Contacto">Contacto</a></li>
+            </ul>
+
+            <!--Menú Hamburguesa (de Bootstrap Icons)-->
+            <button id="open-menu-button">
+                <svg class="svg" xmlns="http://www.w3.org/2000/svg" width="32" height="32" fill="currentColor"
+                    viewBox="0 0 16 16">
+                    <path fill-rule="evenodd"
+                        d="M2.5 12a.5.5 0 0 1 .5-.5h10a.5.5 0 0 1 0 1H3a.5.5 0 0 1-.5-.5m0-4a.5.5 0 0 1 .5-.5h10a.5.5 0 0 1 0 1H3a.5.5 0 0 1-.5-.5m0-4a.5.5 0 0 1 .5-.5h10a.5.5 0 0 1 0 1H3a.5.5 0 0 1-.5-.5" />
+                </svg>
+            </button>
+
+            <button id="close-menu-button">
+                <svg class="svg" xmlns="http://www.w3.org/2000/svg" width="32" height="32" fill="currentColor"
+                    viewBox="0 0 16 16">
+                    <path
+                        d="M2.146 2.854a.5.5 0 1 1 .708-.708L8 7.293l5.146-5.147a.5.5 0 0 1 .708.708L8.707 8l5.147 5.146a.5.5 0 0 1-.708.708L8 8.707l-5.146 5.147a.5.5 0 0 1-.708-.708L7.293 8z" />
+                </svg>
+            </button>
+        </div>
+    </nav>
+    <!--FIN DE LA NAVBAR-->
+
+
+
+    <!--HEADER-->
+    <header>
+        <div class="container header__container">
+            <div class="header__left">
+                <h1>Tú pones la idea, yo le daré forma.</h1>
+                <p>Tu negocio merece una web que transmita quién eres y te haga crecer.</p>
+                <a href="servicios.html" class="button button-primary">Solicita presupuesto</a>
+            </div>
+
+            <div class="header__right">
+                <div class="header__right-image">
+                    <img src="./images/header.webp" alt="Ordenador portátil" loading="lazy">
+                </div>
+            </div>
+        </div>
+    </header>
+    <!--Fin del Header-->
+
+
+
+    <!--Categorías/Características (Iconos de Bootstrap Icons)-->
+
+    <section class="categories">
+
+        <div class="container categories__container">
+            <div class="categories__left">
+                <h2>¿Qué nos hace diferentes?</h2>
+                <p>Nos gusta conocer cada proyecto como si fuera nuestro. En EG apostamos por un trato cercano, honesto
+                    y
+                    personalizado. </p>
+                <a href="sobremi.html" class="button">Más sobre mí</a>
+            </div>
+
+            <div class="categories__right">
+                <article class="category">
+                    <span class="category__icon"><i class="bi bi-people"></i></span>
+                    <h3>1. Trato personalizado</h3>
+                    <p>Conocemos tu negocio y analizamos el mercado para diseñar la estrategia que mejor
+                        se
+                        adapte a tu negocio.</p>
+                </article>
+
+                <article class="category">
+                    <span class="category__icon"><i class="bi bi-palette"></i></span>
+                    <h3>2. Diseño</h3>
+                    <p>No hacemos webs bonitas sin sentido, tratamos de que sean intuitivas y orientadas a objetivos.
+                    </p>
+                </article>
+
+                <article class="category">
+                    <span class="category__icon"><i class="bi bi-lightbulb"></i></span>
+                    <h3>3. Transparencia</h3>
+                    <p>Creemos en la confianza. Te explicamos cada paso y presupuesto con claridad, sin letra pequeña.
+                    </p>
+                </article>
+
+                <article class="category">
+                    <span class="category__icon"><i class="bi bi-emoji-smile"></i></span>
+                    <h3>4. Acompañamiento</h3>
+                    <p>No te dejamos solo después de publicar. Te guiamos y ayudamos con las dudas que te puedan surgir.
+                    </p>
+                </article>
+
+                <article class="category">
+                    <span class="category__icon"><i class="bi bi-piggy-bank"></i></span>
+                    <h3>5. Adaptamos tu presupuesto</h3>
+                    <p>Buscamos soluciones que se ajusten a tus posibilidades sin renunciar a la calidad.</p>
+                </article>
+
+                <article class="category">
+                    <span class="category__icon"><i class="bi bi-balloon-heart"></i></span>
+                    <h3>6. Premiamos tu confianza</h3>
+                    <p>Valoramos a quienes confían en nosotros y siempre
+                        buscamos formas de agradecerlo.</p>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!--Fin de la sección categorías-->
+
+
+
+    <!--Sección para Servicios-->
+
+    <section class="services">
+        <h2>Nuestros servicios</h2>
+        <div class="services services__container">
+            <article class="service">
+                <div class="service__image">
+                    <img src="./images/landingpage.jpg" alt="Landing Page" loading="lazy">
+                </div>
+                <div class="service__info">
+                    <h3>Landing Page Personal</h3>
+                    <p>
+                        Tu carta de presentación online si eres freelance, creador de contenido o profesional
+                        independiente.
+                    </p>
+                    <ul>
+                        <li>Diseño visual a medida</li>
+                        <li>Mínimo 5 secciones</li>
+                        <li>SEO básico y estructura optimizada</li>
+                        <li>Formulario de contacto funcional</li>
+                        <li>Asesoría en dominio y hosting</li>
+                        <li>Entrega estimada: 15 días</li>
+                    </ul>
+                    <a href="contacto.html" class="button button-primary"
+                        title="Ir a la página de contacto">Hablemos</a>
+                </div>
+            </article>
+
+            <article class="service">
+                <div class="service__image">
+                    <img src="./images/webcorporativa.jpg" alt="Web corporativa" loading="lazy">
+                </div>
+                <div class="service__info">
+                    <h3>Web Corporativa</h3>
+                    <p>
+                        Empresas o marcas que buscan transmitir profesionalidad y posicionarse online.
+                    </p>
+                    <ul>
+                        <li>Diseño personalizado acorde a tu identidad visual</li>
+                        <li>Mínimo 5 páginas</li>
+                        <li>Optimización SEO on-page y analítica integrada</li>
+                        <li>Integración con redes sociales y newsletter</li>
+                        <li>Seguridad, mantenimiento y soporte opcional</li>
+                        <li>Entrega estimada: 20 días</li>
+                    </ul>
+                    <a href="contacto.html" class="button button-primary"
+                        title="Ir a la página de contacto">Hablemos</a>
+                </div>
+            </article>
+
+            <article class="service">
+                <div class="service__image">
+                    <img src="./images/tiendaonline.jpg" alt="Tienda online" loading="lazy">
+                </div>
+                <div class="service__info">
+                    <h3>Tienda Online</h3>
+                    <p>
+                        Pensada para vender más y mejor.
+                        Una tienda moderna, segura y fácil de gestionar.
+                    </p>
+                    <ul>
+                        <li>Catálogo de productos y categorías personalizadas</li>
+                        <li>Carrito y checkout optimizado</li>
+                        <li>Pasarelas de pago seguras (Stripe, PayPal, Bizum…)</li>
+                        <li>Gestión de stock, envíos y variantes</li>
+                        <li>Analítica de ventas y asesoramiento inicial</li>
+                        <li>Entrega estimada: 25 días</li>
+                    </ul>
+                    <a href="contacto.html" class="button button-primary"
+                        title="Ir a la página de contacto">Hablemos</a>
+                </div>
+            </article>
+        </div>
+    </section>
+
+    <!--Fin de la sección Servicios-->
+
+
+
+
+    <!--Sección preguntas frecuentes en acordeón-->
+
+    <section class="faqs">
+        <h2>¿Cómo saber si estás en el momento adecuado para dar este paso? </h2>
+        <div class="container faqs__container">
+            <article class="faq">
+                <div class="faq__icon"><i class="bi bi-plus"></i></div>
+                <div class="question__answer">
+                    <h4>¿Tu web refleja realmente la esencia y calidad de tu negocio o tu marca?</h4>
+                    <p>
+                        Si no transmite quién eres ni conecta con tu público, estás perdiendo oportunidades.
+                    </p>
+                </div>
+            </article>
+
+            <article class="faq">
+                <div class="faq__icon"><i class="bi bi-plus"></i></div>
+                <div class="question__answer">
+                    <h4>¿Tienes una estrategia digital clara o solo una presencia online?</h4>
+                    <p>
+                        Una web sin estrategia es como un escaparate sin dirección: nadie llega a verla.
+                    </p>
+                </div>
+            </article>
+
+            <article class="faq">
+                <div class="faq__icon"><i class="bi bi-plus"></i></div>
+                <div class="question__answer">
+                    <h4>¿Tus visitantes se quedan con una buena impresión o pasan de largo?</h4>
+                    <p>
+                        El diseño influye más de lo que crees: la primera impresión lo cambia todo.
+                    </p>
+                </div>
+            </article>
+
+            <article class="faq">
+                <div class="faq__icon"><i class="bi bi-plus"></i></div>
+                <div class="question__answer">
+                    <h4>¿Estás seguro de que tu web está optimizada para convertir clientes?</h4>
+                    <p>
+                        Una web bonita no es suficiente; también tiene que ser estratégica.
+                    </p>
+                </div>
+            </article>
+
+            <article class="faq">
+                <div class="faq__icon"><i class="bi bi-plus"></i></div>
+                <div class="question__answer">
+                    <h4>¿Has probado plantillas o soluciones rápidas que no dieron el resultado esperado?</h4>
+                    <p>
+                        Lo barato suele salir caro, sobre todo cuando hablamos de tu marca.
+                    </p>
+                </div>
+            </article>
+
+            <article class="faq">
+                <div class="faq__icon"><i class="bi bi-plus"></i></div>
+                <div class="question__answer">
+                    <h4>¿Prefieres invertir en calidad o seguir apostando por lo más barato?</h4>
+                    <p>
+                        Invertir bien desde el principio te ahorra tiempo, dinero y frustración.
+                    </p>
+                </div>
+            </article>
+
+            <article class="faq">
+                <div class="faq__icon"><i class="bi bi-plus"></i></div>
+                <div class="question__answer">
+                    <h4>¿Quieres atraer más clientes o simplemente “estar en internet”?</h4>
+                    <p>
+                        Tu web puede ser un motor de crecimiento, no solo una tarjeta de presentación.
+                    </p>
+                </div>
+            </article>
+
+            <article class="faq">
+                <div class="faq__icon"><i class="bi bi-plus"></i></div>
+                <div class="question__answer">
+                    <h4>¿Buscas un proveedor o un aliado que entienda tu visión digital?</h4>
+                    <p>
+                        En EG trabajamos contigo, no solo para ti. Pensamos en tu negocio como si fuera nuestro.
+                    </p>
+                </div>
+            </article>
+        </div>
+    </section>
+
+    <!--Fin de la sección preguntas-->
+
+
+
+
+    <!--Sección de testimonios destacados-->
+
+    <section class="container testimonials__container">
+        <h2>Nuestros clientes hablan</h2>
+        <div class="testimonials__wrapper">
+            <article class="testimonial">
+                <div class="avatar">
+                    <img src="images/avatarmaria.jpg" alt="Imagen María Ruíz" loading="Lazy">
+                </div>
+                <div class="testimonial__info">
+                    <h5>María Ruíz</h5>
+                </div>
+                <div class="testimonial__body">
+                    <p>
+                        No tenía ni idea de por dónde empezar y al final me hizo una web preciosa. Me entendió al
+                        instante y
+                        cuidó cada detalle como si fuera suyo.
+                    </p>
+                </div>
+            </article>
+
+            <article class="testimonial">
+                <div class="avatar">
+                    <img src="images/avatarsandra.jpg" alt="Imagen Sandra Molina" loading="lazy">
+                </div>
+                <div class="testimonial__info">
+                    <h5>Sandra Molina</h5>
+                </div>
+                <div class="testimonial__body">
+                    <p>
+                        Tenía miedo de que mi web no quedara profesional, pero superó mis expectativas. Es paciente y se
+                        nota que le encanta lo que hace. Mil gracias.
+                    </p>
+                </div>
+            </article>
+
+            <article class="testimonial">
+                <div class="avatar">
+                    <img src="images/avatardavid.jpg" alt="Imagen David Mejías" loading="lazy">
+                </div>
+                <div class="testimonial__info">
+                    <h5>David Mejías</h5>
+                </div>
+                <div class="testimonial__body">
+                    <p>
+                        Había probado con otros diseñadores y fue un caos. Con ella fue distinto: escucha, propone y
+                        cumple.
+                        Mi web ahora por fin refleja quién soy y lo que hago.
+                    </p>
+                </div>
+            </article>
+
+            <article class="testimonial">
+                <div class="avatar">
+                    <img src="images/avatarana.jpg" alt="Imagen Ana López" loading="lazy">
+                </div>
+                <div class="testimonial__info">
+                    <h5>Ana López</h5>
+                </div>
+                <div class="testimonial__body">
+                    <p>
+                        Le conté mi idea sin saber explicarme muy bien, y lo entendió todo al momento. Me hizo una web
+                        preciosa, moderna y totalmente yo. No puedo estar más feliz.
+                    </p>
+                </div>
+            </article>
+
+            <article class="testimonial">
+                <div class="avatar">
+                    <img src="images/avatarjuan.jpg" alt="Imagen Juan Ortiz" loading="lazy">
+                </div>
+                <div class="testimonial__info">
+                    <h5>Juan Ortiz</h5>
+                </div>
+                <div class="testimonial__body">
+                    <p>
+                        Desde el primer mensaje me transmitió confianza. Me ayudó con todo el proceso y me dejó una web
+                        de
+                        diez. Se nota que le pone corazón a su trabajo.
+                    </p>
+                </div>
+            </article>
+        </div>
+        <div class="testimonials__pagination"></div>
+    </section>
+
+    <!--Fin de la sección de testimonios-->
+
+
+
+    <!-- FOOTER -->
+
+    <footer class="footer">
+        <div class="container footer__container">
+            <div class="footer__one">
+                <!--LOGO (con enlace al inicio)-->
+                <a href="index.html" title="Ir a la página de Inicio">
+                    <img class="logo" src="images/logo.png" alt="EG Works" loading="eager">
+                </a>
+                <p>Cada proyecto empieza contigo.</p>
+            </div>
+
+            <div class="footer__two">
+                <h4>Enlaces de interés</h4>
+                <ul class="permalinks">
+                    <li><a href="index.html" title="Inicio">Inicio</a></li>
+                    <li><a href="sobremi.html" title="Sobre mí">Sobre mí</a></li>
+                    <li><a href="servicios.html" title="Servicios">Servicios</a></li>
+                    <li><a href="contacto.html" title="Contacto">Contacto</a></li>
+                </ul>
+            </div>
+
+            <div class="footer__three">
+                <h4>Privacidad</h4>
+                <ul class="privacy">
+                    <li><a href="#">Política de Privacidad</a></li>
+                    <li><a href="#">Términos y condiciones</a></li>
+                    <li><a href="#">Política de reembolsos</a></li>
+                </ul>
+            </div>
+
+            <div class="footer__four">
+                <h4>Contacta con nosotros</h4>
+                <div>
+                    <p>+34 636 411 7700</p>
+                    <p>ejemplo@gmail.com</p>
+                </div>
+                <ul class="footer__socials">
+                    <li>
+                        <a href="https://facebook.com" title="Enlace a Facebook" target="_blank"><i
+                                class="bi bi-facebook"></i></a>
+                    </li>
+                    <li>
+                        <a href="https://instagram.com" title="Enlace a Instagram" target="_blank" rel="noreferrer"><i
+                                class="bi bi-instagram"></i></a>
+                    </li>
+                    <li>
+                        <a href="https://x.com" title="Enlace a Twitter" target="_blank" rel="noreferrer"><i
+                                class="bi bi-twitter-x"></i></a>
+                    </li>
+                    <li>
+                        <a href="https://linkedin.com" title="Enlace a Linkedin" target="_blank" rel="noreferrer"><i
+                                class="bi bi-linkedin"></i></a>
+                    </li>
+                </ul>
+            </div>
+
+        </div>
+        <div class="footer__copyright">
+            <small>Copyright &copy; 2025 Todos los derechos reservados</small>
+        </div>
+    </footer>
+
+</body>
+
+</html>

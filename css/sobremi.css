@@ -1,0 +1,177 @@
+* {
+  margin: 0;
+  padding: 0;
+  border: 0;
+  box-sizing: border-box;
+}
+
+/*ESTILO PARA LA SECCIÓN SOBRE MI*/
+
+.about__aboutme {
+  margin-top: 3rem;
+}
+
+.about__aboutme-container {
+  display: grid;
+  grid-template-columns: 40% 60%;
+  gap: 5rem;
+}
+
+.about__aboutme-right > p {
+  margin: 1.6rem 0 2.5rem;
+}
+
+.aboutme__cards {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.5rem;
+}
+
+.aboutme__card {
+  background: var(--color-background-one);
+  padding: 1.6rem;
+  border-radius: 1rem;
+  text-align: center;
+  transition: var(--transition);
+}
+
+.aboutme__card:hover {
+  background: var(--color-background-two);
+  box-shadow: 0 3rem 3rem rgba(0, 0, 0, 0.3);
+}
+
+.aboutme__icon {
+  background: var(--color-danger);
+  padding: 0.6rem;
+  border-radius: 1rem;
+  display: inline-block;
+  margin-bottom: 2rem;
+  font-size: 2rem;
+}
+
+.aboutme__card:nth-child(2) .aboutme__icon {
+  background: var(--color-success);
+}
+
+.aboutme__card:nth-child(3) .aboutme__icon {
+  background: var(--color-primary);
+}
+
+.aboutme__card p {
+  margin-top: 1rem;
+}
+
+/*ESTILO PARA LA SECCIÓN PROYECTOS DESTACADOS*/
+
+.proyects {
+  background: var(--color-background-one);
+  box-shadow: inset 0 0 3rem rgba(0, 0, 0, 0.5);
+}
+
+.proyect__container {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 2rem;
+}
+
+.proyect__card {
+  background: var(--color-background-two);
+  padding: 2rem;
+  border: 1px solid transparent;
+  transition: var(--transition);
+  position: relative;
+  overflow: hidden;
+}
+
+.proyect__card:hover {
+  background: transparent;
+  border-color: var(--color-primary);
+}
+
+.proyect__card-image img {
+  filter: saturate(0);
+}
+
+.proyect__card:hover img {
+  filter: saturate(1);
+}
+
+.proyect__card-info * {
+  text-align: center;
+  margin-top: 1.4rem;
+}
+
+.proyect__card-info p {
+  color: var(--color-light);
+}
+
+.proyect__card-webs {
+  position: absolute;
+  top: 50%;
+  /*Animación enlaces card*/
+  transform: translateY(-50%);
+  right: -100%;
+  display: flex;
+  flex-direction: column;
+  background: var(--color-primary);
+  border-radius: 1rem 0 0 1rem;
+  box-shadow: -2rem 0 2rem rgba(0, 0, 0, 0.3);
+  transition: var(--transition);
+}
+
+.proyect__card:hover .proyect__card-webs {
+  right: 0;
+}
+
+.proyect__card-webs a {
+  padding: 1rem;
+}
+
+/*====>MEDIA QUERIES (TABLETS)<====*/
+
+@media screen and (max-width: 1024px) {
+  .about__aboutme {
+    margin-top: 2rem;
+  }
+
+  .about__aboutme-container {
+    grid-template-columns: 1fr;
+    gap: 4rem;
+  }
+
+  .about__aboutme-left {
+    width: 80%;
+    margin: 0 auto;
+  }
+
+  .proyect__container {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1.5rem;
+  }
+
+  .proyect__card {
+    padding: 1rem;
+  }
+}
+
+/*====>MEDIA QUERIES (TELÉFONOS MÓVILES)<====*/
+
+@media screen and (max-width: 600px) {
+  .aboutme__cards {
+    grid-template-columns: 1fr 1fr;
+    gap: 0.7rem;
+  }
+
+  .proyect__container {
+    grid-template-columns: 1fr 1fr;
+    gap: 0.7rem;
+  }
+
+  .proyect__card {
+    padding: 0;
+  }
+
+  .proyect__card p {
+    margin-bottom: 1.5rem;
+  }
+}

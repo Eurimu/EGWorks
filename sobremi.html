@@ -1,0 +1,348 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset='utf-8'>
+    <meta http-equiv='X-UA-Compatible' content='IE=edge'>
+    <title>EG Works · Diseño & Desarrollo Web</title>
+
+    <!--Favicon-->
+    <link rel="icon" type="image/png" href="images/favicon.webp">
+
+    <meta name='viewport' content='width=device-width, initial-scale=1'>
+    <link rel='stylesheet' type="text/css" media="screen" href='css/styles.css'>
+    <link rel='stylesheet' type="text/css" media="screen" href='css/sobremi.css'>
+    <script src='js/main.js' defer></script>
+
+    <meta name="description"
+        content="Diseño y desarrollo web personalizado para negocios que buscan crecer. EG Works crea páginas intuitivas, modernas y adaptadas a tus objetivos.">
+
+    <!-- GOOGLE FONTS (Merriweather) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Merriweather:ital,opsz,wght@0,18..144,300..900;1,18..144,300..900&display=swap"
+        rel="stylesheet">
+
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+
+</head>
+
+<body>
+
+    <!--MENÚ DE NAVEGACIÓN PRINCIPAL DE LA WEB (Navbar)-->
+    <nav class="nav" aria-label="Navegación principal">
+        <div class="container nav__container">
+
+            <!--LOGO (con enlace al inicio)-->
+            <a href="index.html" title="Ir a la página de Inicio">
+                <img class="logo" src="images/logo.png" alt="EG Works" loading="eager">
+            </a>
+
+
+
+            <!-- Menú de enlaces -->
+            <ul class="nav__menu">
+                <li><a href="index.html" title="Inicio">Inicio</a></li>
+                <li><a href="sobremi.html" title="Sobre mí" class="active">Sobre mí</a></li>
+                <li><a href="servicios.html" title="Servicios">Servicios</a></li>
+                <li><a href="contacto.html" title="Contacto">Contacto</a></li>
+            </ul>
+
+
+
+            <!--Menú Hamburguesa (de Bootstrap Icons)-->
+            <button id="open-menu-button">
+                <svg class="svg" xmlns="http://www.w3.org/2000/svg" width="32" height="32" fill="currentColor"
+                    viewBox="0 0 16 16">
+                    <path fill-rule="evenodd"
+                        d="M2.5 12a.5.5 0 0 1 .5-.5h10a.5.5 0 0 1 0 1H3a.5.5 0 0 1-.5-.5m0-4a.5.5 0 0 1 .5-.5h10a.5.5 0 0 1 0 1H3a.5.5 0 0 1-.5-.5m0-4a.5.5 0 0 1 .5-.5h10a.5.5 0 0 1 0 1H3a.5.5 0 0 1-.5-.5" />
+                </svg>
+            </button>
+
+            <button id="close-menu-button">
+                <svg class="svg" xmlns="http://www.w3.org/2000/svg" width="32" height="32" fill="currentColor"
+                    viewBox="0 0 16 16">
+                    <path
+                        d="M2.146 2.854a.5.5 0 1 1 .708-.708L8 7.293l5.146-5.147a.5.5 0 0 1 .708.708L8.707 8l5.147 5.146a.5.5 0 0 1-.708.708L8 8.707l-5.146 5.147a.5.5 0 0 1-.708-.708L7.293 8z" />
+                </svg>
+            </button>
+        </div>
+    </nav>
+    <!--Fin de la NavBar-->
+
+
+
+
+    <!--SECCION SOBRE MI-->
+    <section class="about__aboutme">
+        <div class="container about__aboutme-container">
+            <div class="about__aboutme-left">
+                <img src="./images/aboutme.webp" alt="Avatar">
+            </div>
+            <div class="about__aboutme-right">
+                <h2>¿Quién hay detrás de esto?</h2>
+                <p>
+                    Me presento, soy Eugenia, diseñadora y desarrolladora web con formación en UX/UI, WordPress y
+                    desarrollo FullStack.
+                </p>
+                Este proyecto surgió tras más de diez años en el mundo laboral y de perseguir mis ganas de viajar,
+                aprender
+                y conocer nuevas culturas, mientras ayudo a otras personas a plasmar en la
+                web su propio
+                negocio, tal y como yo conseguí darle forma al mío.
+                </p>
+
+                <div class="aboutme__cards">
+                    <article class="aboutme__card">
+                        <span class="aboutme__icon">
+                            <i class="bi bi-brush"></i>
+                        </span>
+                        <h3>UX/UI</h3>
+                        <p>Diseño</p>
+                    </article>
+
+                    <article class="aboutme__card">
+                        <span class="aboutme__icon">
+                            <i class="bi bi-wordpress"></i>
+                        </span>
+                        <h3>Wordpress</h3>
+                        <p>Diseño web</p>
+                    </article>
+
+                    <article class="aboutme__card">
+                        <span class="aboutme__icon">
+                            <i class="bi bi-filetype-js"></i>
+                        </span>
+                        <h3>FullStack</h3>
+                        <p>Desarrollo Web</p>
+                    </article>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!--FIN DE LA SECCION SOBRE MI-->
+
+
+
+
+
+    <!--SECCION PROYECTOS DESTACADOS-->
+    <section class="proyects">
+        <h2>Proyectos destacados</h2>
+        <div class="container proyect__container">
+            <article class="proyect__card">
+                <div class="proyect__card-image">
+                    <img src="./images/flordeluna.png" alt="Diseño Flor de Luna">
+                </div>
+                <div class="proyect__card-info">
+                    <h3>Flor de Luna</h3>
+                    <p>Diseño web (Figma)</p>
+                </div>
+                <div class="proyect__card-webs">
+                    <a href="https://dribbble.com" target="_blank" rel="noreferrer" title="Enlace a Dribble"><i
+                            class="bi bi-dribbble"></i></a>
+                    <a href="https://behance.net" target="_blank" rel="noreferrer" title="Enlace a Behance"><i
+                            class="bi bi-behance"></i></a>
+                    <a href="https://github.com" target="_blank" rel="noreferrer" title="Enlace a Github"><i
+                            class="bi bi-github"></i></a>
+                </div>
+            </article>
+
+            <article class="proyect__card">
+                <div class="proyect__card-image">
+                    <img src="./images/arteenpared.png" alt="Arte en Pared">
+                </div>
+                <div class="proyect__card-info">
+                    <h3>Arte en Pared</h3>
+                    <p>Diseño web (Html, CSS)</p>
+                </div>
+                <div class="proyect__card-webs">
+                    <a href="https://dribbble.com" target="_blank" rel="noreferrer" title="Enlace a Dribble"><i
+                            class="bi bi-dribbble"></i></a>
+                    <a href="https://behance.net" target="_blank" rel="noreferrer" title="Enlace a Behance"><i
+                            class="bi bi-behance"></i></a>
+                    <a href="https://github.com" target="_blank" rel="noreferrer" title="Enlace a Github"><i
+                            class="bi bi-github"></i></a>
+                </div>
+            </article>
+
+            <article class="proyect__card">
+                <div class="proyect__card-image">
+                    <img src="./images/latarazana.png" alt="Diseño La Tarazana">
+                </div>
+                <div class="proyect__card-info">
+                    <h3>La Tarazana</h3>
+                    <p>Diseño web (HTML, CSS)</p>
+                </div>
+                <div class="proyect__card-webs">
+                    <a href="https://dribbble.com" target="_blank" rel="noreferrer" title="Enlace a Dribble"><i
+                            class="bi bi-dribbble"></i></a>
+                    <a href="https://behance.net" target="_blank" rel="noreferrer" title="Enlace a Behance"><i
+                            class="bi bi-behance"></i></a>
+                    <a href="https://github.com" target="_blank" rel="noreferrer" title="Enlace a Github"><i
+                            class="bi bi-github"></i></a>
+                </div>
+            </article>
+
+            <article class="proyect__card">
+                <div class="proyect__card-image">
+                    <img src="./images/portfolio.png" alt="Portfolio">
+                </div>
+                <div class="proyect__card-info">
+                    <h3>Portfolio</h3>
+                    <p>Diseño web (Wordpress)</p>
+                </div>
+                <div class="proyect__card-webs">
+                    <a href="https://dribbble.com" target="_blank" rel="noreferrer" title="Enlace a Dribble"><i
+                            class="bi bi-dribbble"></i></a>
+                    <a href="https://behance.net" target="_blank" rel="noreferrer" title="Enlace a Behance"><i
+                            class="bi bi-behance"></i></a>
+                    <a href="https://github.com" target="_blank" rel="noreferrer" title="Enlace a Github"><i
+                            class="bi bi-github"></i></a>
+                </div>
+            </article>
+
+            <article class="proyect__card">
+                <div class="proyect__card-image">
+                    <img src="./images/descansaviajando.png" alt="Diseño Descansa Viajando">
+                </div>
+                <div class="proyect__card-info">
+                    <h3>Descansa Viajando</h3>
+                    <p>Diseño web (Figma)</p>
+                </div>
+                <div class="proyect__card-webs">
+                    <a href="https://dribbble.com" target="_blank" rel="noreferrer" title="Enlace a Dribble"><i
+                            class="bi bi-dribbble"></i></a>
+                    <a href="https://behance.net" target="_blank" rel="noreferrer" title="Enlace a Behance"><i
+                            class="bi bi-behance"></i></a>
+                    <a href="https://github.com" target="_blank" rel="noreferrer" title="Enlace a Github"><i
+                            class="bi bi-github"></i></a>
+                </div>
+            </article>
+
+            <article class="proyect__card">
+                <div class="proyect__card-image">
+                    <img src="./images/adoptaunperrito.png" alt="Diseño Adopta un perrito">
+                </div>
+                <div class="proyect__card-info">
+                    <h3>Adopta un perrito</h3>
+                    <p>Diseño web (HTML, CSS)</p>
+                </div>
+                <div class="proyect__card-webs">
+                    <a href="https://dribbble.com" target="_blank" rel="noreferrer" title="Enlace a Dribble"><i
+                            class="bi bi-dribbble"></i></a>
+                    <a href="https://behance.net" target="_blank" rel="noreferrer" title="Enlace a Behance"><i
+                            class="bi bi-behance"></i></a>
+                    <a href="https://github.com" target="_blank" rel="noreferrer" title="Enlace a Github"><i
+                            class="bi bi-github"></i></a>
+                </div>
+            </article>
+
+            <article class="proyect__card">
+                <div class="proyect__card-image">
+                    <img src="./images/ejercicioclase.png" alt="Diseño web Stockholm">
+                </div>
+                <div class="proyect__card-info">
+                    <h3>Stockholm</h3>
+                    <p>Diseño web - ejercicio de clase (HTML, CSS)</p>
+                </div>
+                <div class="proyect__card-webs">
+                    <a href="https://dribbble.com" target="_blank" rel="noreferrer" title="Enlace a Dribble"><i
+                            class="bi bi-dribbble"></i></a>
+                    <a href="https://behance.net" target="_blank" rel="noreferrer" title="Enlace a Behance"><i
+                            class="bi bi-behance"></i></a>
+                    <a href="https://github.com" target="_blank" rel="noreferrer" title="Enlace a Github"><i
+                            class="bi bi-github"></i></a>
+                </div>
+            </article>
+
+            <article class="proyect__card">
+                <div class="proyect__card-image">
+                    <img src="./images/ejercicioclasedos.png" alt="Ejercicio prueba técnica">
+                </div>
+                <div class="proyect__card-info">
+                    <h3>Prueba técnica</h3>
+                    <p>Diseño web - ejercicio de clase (HTML, CSS, JavaScript)</p>
+                </div>
+                <div class="proyect__card-webs">
+                    <a href="https://dribbble.com" target="_blank" rel="noreferrer" title="Enlace a Dribble"><i
+                            class="bi bi-dribbble"></i></a>
+                    <a href="https://behance.net" target="_blank" rel="noreferrer" title="Enlace a Behance"><i
+                            class="bi bi-behance"></i></a>
+                    <a href="https://github.com" target="_blank" rel="noreferrer" title="Enlace a Github"><i
+                            class="bi bi-github"></i></a>
+                </div>
+            </article>
+        </div>
+    </section>
+    <!--FIN DE LA SECCION PROYECTOS DESTACADOS-->
+
+
+    <!-- FOOTER -->
+
+    <footer class="footer">
+        <div class="container footer__container">
+            <div class="footer__one">
+                <!--LOGO (con enlace al inicio)-->
+                <a href="index.html" title="Ir a la página de Inicio">
+                    <img class="logo" src="images/logo.png" alt="EG Works" loading="eager">
+                </a>
+                <p>Cada proyecto empieza contigo.</p>
+            </div>
+
+            <div class="footer__two">
+                <h4>Enlaces de interés</h4>
+                <ul class="permalinks">
+                    <li><a href="index.html" title="Inicio">Inicio</a></li>
+                    <li><a href="sobremi.html" title="Sobre mí">Sobre mí</a></li>
+                    <li><a href="servicios.html" title="Servicios">Servicios</a></li>
+                    <li><a href="contacto.html" title="Contacto">Contacto</a></li>
+                </ul>
+            </div>
+
+            <div class="footer__three">
+                <h4>Privacidad</h4>
+                <ul class="privacy">
+                    <li><a href="#">Política de Privacidad</a></li>
+                    <li><a href="#">Términos y condiciones</a></li>
+                    <li><a href="#">Política de reembolsos</a></li>
+                </ul>
+            </div>
+
+            <div class="footer__four">
+                <h4>Contacta con nosotros</h4>
+                <div>
+                    <p>+34 636 411 7700</p>
+                    <p>ejemplo@gmail.com</p>
+                </div>
+                <ul class="footer__socials">
+                    <li>
+                        <a href="https://facebook.com" title="Enlace a Facebook" target="_blank" rel="noreferrer"><i
+                                class="bi bi-facebook"></i></a>
+                    </li>
+                    <li>
+                        <a href="https://instagram.com" title="Enlace a Instagram" target="_blank" rel="noreferrer"><i
+                                class="bi bi-instagram"></i></a>
+                    </li>
+                    <li>
+                        <a href="https://x.com" title="Enlace a Twitter" target="_blank" rel="noreferrer"><i
+                                class="bi bi-twitter-x"></i></a>
+                    </li>
+                    <li>
+                        <a href="https://linkedin.com" title="Enlace a Linkedin" target="_blank" rel="noreferrer"><i
+                                class="bi bi-linkedin"></i></a>
+                    </li>
+                </ul>
+            </div>
+
+        </div>
+        <div class="footer__copyright">
+            <small>Copyright &copy; 2025 Todos los derechos reservados</small>
+        </div>
+    </footer>
+
+</body>
+
+</html>
